@@ -59,6 +59,51 @@ public class Project3 {
 	}
 }
 ````
+# 출력 Practice
+
+````
+public class Test {
+	// 자기소개
+
+	// 콘솔에 다음을 출력 하시오
+	// 가능하면 : 을 정렬 해보세요
+
+	public static void main(String[] args) {
+
+		// 콘솔창 (표준출력공간)
+
+		// System.out : 표준 출력공간
+		// System.in : 표준 입력공간
+
+		// println : 출력 후 줄 바꿔줌
+		// print : 출력 (줄 안바꿔줌)
+		// printf : 출력 형식 잡을때 사용
+
+		System.out.println("둘 \t");
+		System.out.println("셋 \t");
+
+		// \n(enter-> 줄이 바뀜), \t(tab -> 4칸)
+
+		// **************
+		// * 이름 : ㅇㅇ *
+		// * 나이 : 20 *
+		// * 사는곳 : 종로 *
+		// **************
+		System.out.println("*****************\n* 이름\t: 엠지\t*\n* 나이\t: 20\t*\n* 사는곳\t: 종로\t*\n*****************");
+		System.out.println("*****************\n* 이름\t: 엠지\t*\n* 나이\t: 20\t*\n* 사는곳\t: 종로\t*\n*****************");
+
+		// *
+		// ***
+		// *******
+		// *********
+
+		System.out.println("     *     ");
+		System.out.println("    ***    ");
+		System.out.println("  *******  ");
+		System.out.println(" ********* ");
+	}
+}
+````
 
 
 
