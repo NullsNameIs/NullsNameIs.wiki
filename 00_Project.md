@@ -17,9 +17,7 @@ public class Project {
 
 		String aa = "Hi";
 		String bb = "there";
-
 	}
-
 }
 ```
 ___
