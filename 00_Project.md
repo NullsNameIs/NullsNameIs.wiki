@@ -41,10 +41,26 @@ public class Project2 {              // 범위
 	}
 }
 ```
+___
 
+# 단축키
 
+* 정말 유용한 단축키
 
-
+* 코드 이동 : alt + 방향키 (위, 아래)
+* 코드 복사 : ctrl + alt + 방향키 (위, 아래)
+* 코드 한줄 삭제 : ctrl + d
+````
+public class Project3 {
+// perspective : 모드 (java, jsp, python .. )
+	// 이 부분은(main) 무조건 필요 : JVM만 여기서 찾아서 실행
+	public static void main(String[] args) {                // 모든 소스코드는 이 안에 있어야 함.
+		System.out.println("123");
+		System.out.println("123");
+		System.out.println("123");
+	}
+}
+````
 
 
 
