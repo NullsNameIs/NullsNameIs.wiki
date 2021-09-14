@@ -22,3 +22,33 @@ public class Project {
 
 }
 ```
+___
+
+# 자동완성
+
+
+* 주석(comment) : 메모처럼 쓰는거
+* ==> 컴파일(번역) 할 때 무시
+* 한줄 주석 : ctrl + /
+```
+public class Project2 {              // 범위
+	// 자동완성 : ctrl + space
+	// ma 자동완성
+	public static void main(String[] args) {
+		// 출력하는 코드를 작성하시오
+		// syso 치고 자동완성
+		System.out.println("자동완성 마스터");
+	}
+}
+```
+
+
+
+
+
+
+
+
+
+
+
