@@ -147,3 +147,40 @@ public class Variable3 {
 		 System.out.println("*******************");
 	}
 }
+````
+___
+
+# Scanner
+
+* 키보드 입력 받을 준비 - Scanner
+* string 은 next();
+* 다른건 각각의 자료형이 뒤로, ex) nextXXX();
+ 
+````
+import java.util.Scanner;
+
+public class Variable4 {
+	public static void main(String[] args) {
+
+		Scanner keyboard = new Scanner(System.in);
+
+		// 이름을 입력 받기 -> 뭘 입력하지 표시
+		System.out.println("이름 : ");
+		String name = keyboard.next();
+
+		System.out.println("나이 : ");
+		int age = keyboard.nextInt();
+
+
+		// 나이를 입력 받기 -> XX님 당신은 XXX살입니다.
+		// System.err.println(name + "님 당신은" + age + " 살입니다.");
+
+		System.out.println("대학 : ");
+		String name1 = keyboard.next();
+		System.out.println("등록금 : ");
+		String money = keyboard.next();
+
+		System.out.println(name1 + "의 등록금 은 " + money + "원 입니다.");
+	}
+}
+````
