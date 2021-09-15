@@ -76,3 +76,76 @@ public class Variable1 {
 	}
 }
 ````
+# Profile
+
+* 개인정보
+이름
+나이
+키
+````
+public class Variable3 {
+	public static void main(String[] args) {
+		String name = "mz";
+		int age = 20;
+		double height = 160.5;
+
+		System.out.println(name);
+		System.out.println(age);
+		System.out.println(height);
+
+>  Test 
+		// 보이는 그대로 콘솔에 (변수를 사용해서)
+
+		/*
+		 * 핸드폰 정보 ********* 
+		 * 모델명 - i6s 
+		 * 제조사 - Apple 
+		 * 디스플레이 - 5.6 inch 
+		 * 가격 - 1000 $ 
+		 * 재고유무 - true
+		 *******************
+		 */
+
+		 String modelname = "i6s"; 
+		 String company = "Apple"; 
+		 double display = 5.6; int
+		 price = 1000; 
+		 boolean stock = true; 
+		 
+		 System.out.println("모델명 - " + modelname); 
+		 System.out.println("제조사 - " + company); 
+		 String size = "centimeter"; 
+		 System.out.println("디스플레이 - " + display + size); 
+		 System.out.println("가격 - " + price + "$");
+		 System.out.println("재고유무 - " + stock);
+		 System.out.println("*******************");
+		 
+> Self-test
+
+		/*
+		 * 핸드폰 정보 ********* 
+		 * 모델명 - i6s 
+		 * 제조사 - Apple 
+		 * 디스플레이 - 5.6 inch 
+		 * 가격 - 1000 $ 
+		 * 재고유무 - true
+		 *******************
+		 */
+
+		 String modelname1 = "i12";
+		 String company1 = "Apple";
+		 double display1 = 5.6;
+		 int price1 = 1000;
+		 boolean stock1 = true;
+
+		 System.out.println("핸드폰 정보 *********");
+		 System.out.println("모델명 : " + modelname1);
+		 System.out.println("제조사 : " + company1);
+		 System.out.println("디스플레이 : " + display1 + "inch");
+		 System.out.println("가격 : " + price1 + "$");
+		 System.out.println("재고확인 : " + stock1);
+		 System.out.println("*******************");
+	}
+}
+
+
