@@ -93,8 +93,7 @@ public class Variable3 {
 		System.out.println(age);
 		System.out.println(height);
 
->  Test 
-		// 보이는 그대로 콘솔에 (변수를 사용해서)
+>  Test
 
 		/*
 		 * 핸드폰 정보 ********* 
