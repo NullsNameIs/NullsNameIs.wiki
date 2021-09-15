@@ -148,7 +148,7 @@ public class Variable3 {
 }
 ````
 
-# Scanner
+# 입력 준비 Scanner
 
 * 키보드 입력 받을 준비 - Scanner
 * string 은 next();
