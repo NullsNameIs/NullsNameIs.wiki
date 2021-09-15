@@ -64,8 +64,8 @@ public class Variable1 {
 		int TheNumberOfMyFinger = 10;
 		System.out.println(TheNumberOfMyFinger);
 
-		int SHOESIZE; // 상수
-						// 변수
+		int SHOESIZE; // 상수 // 변수
+						
 
 		// 옷 사이즈 : 30inch;
 
