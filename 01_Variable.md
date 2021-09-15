@@ -78,6 +78,7 @@ public class Variable1 {
 ````
 # Profile
 
+* 출력 연습
 * 개인정보
 (이름 / 나이 / 키)
 ````
