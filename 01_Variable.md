@@ -42,7 +42,7 @@ public class Variable1 {
 		int phoneCost3 = 2000;
 		System.out.println(phoneCost3);
 
-# Test
+Test!
 		// 신발 사이즈 : 260mm
 
 		int shoesSize = 260;
