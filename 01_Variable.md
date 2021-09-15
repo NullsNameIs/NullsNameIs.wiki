@@ -147,7 +147,6 @@ public class Variable3 {
 	}
 }
 ````
-___
 
 # Scanner
 
