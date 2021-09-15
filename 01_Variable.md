@@ -146,5 +146,3 @@ public class Variable3 {
 		 System.out.println("*******************");
 	}
 }
-
-
