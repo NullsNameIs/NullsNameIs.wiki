@@ -42,7 +42,8 @@ public class Variable1 {
 		int phoneCost3 = 2000;
 		System.out.println(phoneCost3);
 
-Test!
+
+> Test 
 		// 신발 사이즈 : 260mm
 
 		int shoesSize = 260;
@@ -50,7 +51,7 @@ Test!
 		System.out.println(shoesSize);
 		System.out.println("mm");
 
-		// 저거 한줄만 써서 나오게
+		// 한줄만 써서 나오게
 		System.out.println("신발사이즈 :" + shoesSize + "mm");
 
 		shoesSize = 280;
