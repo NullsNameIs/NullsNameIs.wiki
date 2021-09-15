@@ -79,9 +79,7 @@ public class Variable1 {
 # Profile
 
 * 개인정보
-이름
-나이
-키
+(이름 / 나이 / 키)
 ````
 public class Variable3 {
 	public static void main(String[] args) {
