@@ -1,3 +1,5 @@
+21.09.01
+
 # 변수
 
 
@@ -11,3 +13,64 @@
 1. 자유롭되 몇가지 제한 자바문법x(예약어), 숫자로 시작x 소문자로 시작o => 야속 띄어쓰기 대신 _ 또는 낙타체
 2. 특수문자는 _만($도 가능) 자바문법을 꼭 써야되면 앞에 _
 
+
+````
+public class Variable1 {
+	public static void main(String[] args) {      
+                // 내 나이를 저장
+		int myAge; // myAge라는 그릇을 만든거
+		myAge = 20; // myAge에 20을 담음
+		System.out.println(myAge);
+		System.out.println("aasdcsadgqergqerg");
+
+		int _int;
+
+		// 핸드폰 가격(1000) 저장하기 - phoneCost
+		int phoneCost; // 변수 선언
+		phoneCost = 1000; // 초기화
+		System.out.println(phoneCost);
+
+		phoneCost = 2000;
+		System.out.println(phoneCost);
+
+		int phoneCost2 = 5000; // 36, 37 줄 한번에 (선언 초기화 한번예)
+
+		System.out.print("폰 가격 : ");
+		System.out.print(phoneCost2);
+		System.out.println("$");
+
+		int phoneCost3 = 2000;
+		System.out.println(phoneCost3);
+
+# Test
+		// 신발 사이즈 : 260mm
+
+		int shoesSize = 260;
+		System.out.println("신발사이즈 : ");
+		System.out.println(shoesSize);
+		System.out.println("mm");
+
+		// 저거 한줄만 써서 나오게
+		System.out.println("신발사이즈 :" + shoesSize + "mm");
+
+		shoesSize = 280;
+		System.out.println("신발사이즈 :" + shoesSize + "mm");
+
+		int The_number_of_my_hair = 2000000;
+		System.out.println(The_number_of_my_hair);
+
+		int TheNumberOfMyFinger = 10;
+		System.out.println(TheNumberOfMyFinger);
+
+		int SHOESIZE; // 상수
+						// 변수
+
+		// 옷 사이즈 : 30inch;
+
+		int clothsize = 30;
+		int clothsize222 = 32;
+		System.out.println("옷 사이즈 : " + clothsize + "inch");
+
+	}
+}
+````
