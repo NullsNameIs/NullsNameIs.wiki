@@ -123,18 +123,18 @@ public class Variable3 {
 
 		/*
 		 * 핸드폰 정보 ********* 
-		 * 모델명 : i6s 
+		 * 모델명 : i12 
 		 * 제조사 : Apple 
-		 * 디스플레이 : 5.6 inch 
-		 * 가격 : 1000 $ 
+		 * 디스플레이 : 5.8 inch 
+		 * 가격 : 1200 $ 
 		 * 재고확인 : true
 		 *******************
 		 */
 
 		 String modelname1 = "i12";
 		 String company1 = "Apple";
-		 double display1 = 5.6;
-		 int price1 = 1000;
+		 double display1 = 5.8;
+		 int price1 = 1200;
 		 boolean stock1 = true;
 
 		 System.out.println("핸드폰 정보 *********");
