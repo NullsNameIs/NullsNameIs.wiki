@@ -77,6 +77,93 @@ public class Variable1 {
 	}
 }
 ````
+# 선언 
+
+* 자료형
+
+ 1. 기본형
+* int, double, char, boolean, ....
+* 메모리 공간중 stack영역에 실제 데이터가 저장
+* stack영역의 데이터들은 프로그램 종료시 자동처리됨
+
+2. 참조형
+* 객체의 참조 값을 나타내는 자료형, string
+* 실제 값 head영역에, stack에는 값이 있는 heap영역의 번지수가 저장
+* heap 영역은 수동으로 정리 해줘야함
+* 자바는 자동 정리됨 => GC(Garbage collection) , (C언어 등은 수동 정리 필수)
+
+````
+public class Variable2 {
+
+	public static void main(String[] args) {
+
+		// 1. 정수형(소수점 없는 숫자)
+		// byte 127까지, short 32222까지, int 21억.., long..
+		// 보통 int (default)
+
+		byte aa = 127;
+
+		long myAge = 2200000000L; // long 예시
+
+		byte myAge1 = 100;
+
+		int myAge2 = 100;
+
+		System.out.println(123);
+
+		// 2. 실수형(소수점 있는 숫자)
+		// float, double
+		// 보통 double (default)
+
+		float eye = 0.5f;
+
+		double eyeSight = 0.6;
+		System.out.println(eyeSight);
+
+		// 3. 글자 (한 글자) - 알긴 알아야됨. 안쓸거
+		// 나중에 ' 아스키 코드 '
+
+		char gender = '남';
+		System.out.println(gender);
+
+		// 4. 문자 / 문자열 (여러 자)
+		// String
+
+		// 이름 저장
+		String name = "mz";
+		System.out.println(name);
+
+		/*
+		 * 정수에 int 실수에 double 글자에 String
+		 * 
+		 */
+
+		// 5. 논리형 (참/거짓)
+		// boolean : 2개 중 하나만 입력 가능
+		// 값 : true, false
+
+		boolean soldOut = false;
+		System.out.println(soldOut);
+
+		int a = 10;
+		int b = 20;
+		boolean judge = a < b;
+		System.out.println(judge);
+		System.out.println(a > b);
+
+		int c, d, e;
+		// int c=1, d=2, e=3;
+
+		c = 1;
+		d = 2;
+		e = 3;
+
+		// 6. 아무것도 없다
+		// void
+	}
+}
+````
+
 # Profile
 
 * 출력 연습
