@@ -56,6 +56,7 @@ public class Operator {
 
 * 단항 연산자 : ! (NOT) : !A : A의 결과를 반대로
 
+* 짝수 a % 2 == 0 홀수 a % 2 == 1
 
 ````
 public class Operator2 {
@@ -124,7 +125,7 @@ public class Operator2 {
 		int dc = age % 2 == 0 ? 1000 : 500;
 		System.out.println(dc);
 
-		// 총요금
+		// 총요금 구하기
 		// 입장료 - 할인
 
 		int price = ticket - dc;
