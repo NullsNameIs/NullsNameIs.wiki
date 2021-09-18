@@ -141,3 +141,62 @@ public class Operator2 {
 	}
 }
 ````
+
+# 입, 출력
+
+* 숫자 4개를 하나씩 입력 ex) 입력1 =
+* 사용자가 숫자 하나 입력 ex) 입력2 = x ... 2개 더
+* 총 합 = 입력값1 + 입력값2 + 입력값3 + 입력값4
+* int a, b, c, d, result;
+
+````
+import java.util.Scanner;
+
+public class Problem01 {
+	public static void main(String[] args) {
+		/*
+		 * Scanner vvv = new Scanner(System.in); 
+		 * a = vvv.nextInt(); 
+		 * b = vvv.nextInt(); 
+		 * c = vvv.nextInt(); 
+		 * d = vvv.nextInt(); 
+		 * 
+		 * System.out.println(a + b + c + d);
+		 * 
+		 * System.out.println("첫 번째 숫자를 입력하세요 : "); 
+		 * a = vvv.nextInt();
+		 * 
+		 * System.out.println("두 번째 숫자를 입력하세요 : "); 
+		 * b = vvv.nextInt();
+		 * 
+		 * System.out.println("네 번째 숫자를 입력하세요 : "); 
+		 * c = vvv.nextInt();
+		 * 
+		 * System.out.println("네 번째 숫자를 입력하세요 : "); 
+		 * d = vvv.nextInt();
+		 * 
+		 * result = a + b + c + d; System.out.println("합계: " + result);
+		 * System.out.println("상세 결과: " + a + " + " + b + " + " + c + " + " + d + " = "
+		 * + result);
+		 * 
+		 * System.out.printf("상세 결과: %d + %d + %d + %d = %d", a,b,c,d,result);
+		 * 
+		 */	
+	
+		Scanner vvv = new Scanner(System.in);
+		// 입력 1, 2 = int , 입력 3, 4 = double , result =double 로 5개 출력
+		
+		int a = vvv.nextInt();
+		int b = vvv.nextInt();
+		double c = vvv.nextDouble();
+		double d = vvv.nextDouble();
+		double result = a+b+c+d;
+	
+		System.out.println(a);
+		System.out.println(b);
+		System.out.println(c);
+		System.out.println(d);
+		System.out.println(result);
+	}
+}
+````
