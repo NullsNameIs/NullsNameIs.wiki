@@ -28,8 +28,7 @@ public class Printf {
 
 		// a는 2자리수로, b는 소수점 이하 1자리
 		System.out.printf("a는 %02d이고 b는 %.1f이고 c는 %s이다\n", a, b, c);
-````
-````		
+	
 // Test
 
 		Scanner keyboard = new Scanner(System.in);
@@ -44,24 +43,7 @@ public class Printf {
 		// 신장과 체중은 소수점 몇자리를 입력하든,
 		// 신장은 소수점 1자리, 체중 소수점2자리
 
-		/*
-		 * System.out.printf("이름 : "); 
-		 * String name = keyboard.next();
-		 * System.out.printf("나이 : "); 
-                 * int age = keyboard.nextInt();
-		 * System.out.printf("키 : "); 
-                 * double height = keyboard.nextDouble();
-		 * System.out.printf("체중 : "); 
-                 * double weight = keyboard.nextDouble();
-		 
-		 * System.out.printf("이름 : %s\n", name); 
-                 * System.out.printf("나이 : %d\n", age);
-		 * System.out.printf("키 : %.1f\n", height); 
-                 * System.out.printf("체중 : %.2f\n", weight);
-
-		 * System.out.println("-----------------");
-		 */
-	
+		
 		//출력 결과
 		/*
 		 * 003) --------- 
@@ -80,40 +62,18 @@ public class Printf {
 		int cost = keyboard.nextInt();
 		double Weight = keyboard.nextDouble();
 		String company = keyboard.next();
-		
+
+//println		
 		System.out.println("003) ---------");
 		System.out.println("Model: "+ name);
 		System.out.println("Cost: "+ cost +"$");
 		System.out.println("weight : " + Weight + "g");
 		System.out.println("Designed By " + company);
 
-		/*
-		 * System.out.println("Model : "); 
-		 * String model = keyboard.next();
-		 * 
-		 * System.out.println("Cost : "); 
-		 * int cost = keyboard.nextInt();
-		 * 
-		 * System.out.println("Weight : "); 
-		 * double weight1 = keyboard.nextDouble();
-		 * 
-		 * System.out.println("Company : "); 
-		 * String company = keyboard.next();
-		 * 
-		 * System.out.println("003) ---------"); 
-		 * System.out.printf(" : %s\n", model);
-		 * 
-		 * System.out.printf("1200 : %d$\n", cost); 
-		 * System.out.printf("120.5 : %.1fg\n", weight1); 
-		 * //System.out.println("Designed By " + company);
-		 * System.out.printf("Designed By \"%s\"\n" , company);
-		 * System.out.printf("100%%");
-		 * 
-		 * int num = 3;
-		 */
-
-		
-/*		System.out.println("모델명 : ");
+	
+//prinf		
+/*
+		System.out.println("모델명 : ");
 		String model = k.next();
 		System.out.println("가격 : ");
 		int price = k.nextInt();
