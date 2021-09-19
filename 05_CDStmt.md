@@ -374,3 +374,49 @@ public class NGame {
 	}
 }
 ````
+# 무한반복 While 
+````
+import java.util.Random;
+import java.util.Scanner;
+
+public class NGame2 {
+	public static void main(String[] args) {
+                Scanner k = new Scanner(System.in);
+                Random r = new Random();
+
+		// 랜덤 숫자 뽑기
+		int conNum = r.nextInt(99) + 1;
+		System.out.println(conNum); // 컴퓨터가 뽑은 랜덤 숫자(개발자 확인용)
+
+		// 언제 끝? -> 맞추면
+		// 몇 번 시도에 정답을 맞췄는지 안내
+		// ex) oo번 만에 정답!
+		// @1~100이 아닌 숫자를 입력하면 어쩔건지?
+		int turn = 0;
+		while (true) {
+			turn++;
+
+			// 사용자가 대답
+			System.out.println("Num(1~100) : ");
+			int myNum = k.nextInt();
+
+			// if (myNum > 100 || myNum <= 0) {
+			// System.out.printf("입력 오류, 범위를 확인하세요");
+			// continue;
+
+			// 판정
+			if (conNum == myNum) {
+				System.out.printf("Correct you tried %d times", turn);
+				break;
+			} else if (myNum > 100 || myNum <= 0) {
+				System.out.println("입력 오류, 범위를 확인하세요");
+			} else if (conNum < myNum) {
+				System.out.println("Down");
+			} else {
+				System.out.println("up");
+				turn++;
+			}
+		}
+	}
+}
+````
