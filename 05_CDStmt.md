@@ -513,3 +513,128 @@ public class Test_Avg2 {
 	}
 }
 ````
+# Test - MoneyProgram
+````
+import java.util.Scanner;
+
+public class Test_ChangeMoney {
+	public static void main(String[] args) {
+
+		// 잔돈 계산 해주는 프로그램
+
+		// 이렇게 입력하면
+		// 137894
+
+		// 5만원 : 2장
+		// 1만원 : 3장
+		// 5천원 : 1장
+		// 1천원 : 2장
+		// 500원 : 1개
+		// 100원 : 3개
+		// 50원 : 1개
+		// 10원 : 4개
+		// 1원 단위: 잔돈 불가 금액 : 4원
+
+		Scanner k = new Scanner(System.in);
+		// 137894
+		System.out.println("거스름돈 계산");
+		int myMoney = k.nextInt();
+
+		if (myMoney >= 50000) {
+			int fw = myMoney / 50000;
+			System.out.println("5만원권 : " + fw + "장");
+			myMoney %= 50000;// myMoney = myMoney % 50000; // --> 34894 원
+		}
+		if (myMoney >= 10000) {
+			int ow = myMoney / 10000;
+			System.out.println("1만원권 : " + ow + "장");
+			myMoney %= 50000;// 7894원
+		}
+		if (myMoney >= 5000) {
+			int ffw = myMoney / 5000;
+			System.out.println("5천원권 : " + ffw + "장");
+			myMoney %= 5000;// 2894원
+		}
+		if (myMoney >= 1000) {
+			int oow = myMoney / 1000;
+			System.out.println("1천원권 : " + oow + "장");
+			myMoney %= 1000;// 894원
+		}
+		if (myMoney >= 500) {
+			int ooow = myMoney / 500;
+			System.out.println("500원 : " + ooow + "개");
+			myMoney %= 500;// 394원
+		}
+		if (myMoney >= 100) {
+			int oooow = myMoney / 100;
+			System.out.println("100원 : " + oooow + "개");
+			myMoney %= 500;// 94원
+		}
+		if (myMoney >= 50) {
+			int ooooow = myMoney / 50;
+			System.out.println("50원 : " + ooooow + "개");
+			myMoney %= 50;// 44원
+		}
+		if (myMoney >= 10) {
+			int oooooow = myMoney / 10;
+			System.out.println("10원 : " + oooooow + "개");
+			myMoney %= 10;// 4원
+		}
+	}
+}
+````
+# Test - MoneyProgram 2
+````
+import java.util.Scanner;
+
+public class Test_ChangeMoney2 {
+	public static void main(String[] args) {
+		Scanner k = new Scanner(System.in);
+		// 137894
+		System.out.println("거스름돈 계산");
+		int myMoney = k.nextInt();
+		int count = 0;
+
+		if (myMoney >= 50000) {
+			count = myMoney / 50000;
+			System.out.println("5만원권 : " + count + "장");
+			myMoney %= 50000;// myMoney = myMoney % 50000; // --> 34894 원
+		}
+		if (myMoney >= 10000) {
+			count = myMoney / 10000;
+			System.out.println("1만원권 : " + count + "장");
+			myMoney %= 50000;// 7894원
+		}
+		if (myMoney >= 5000) {
+			count = myMoney / 5000;
+			System.out.println("5천원권 : " + count + "장");
+			myMoney %= 5000;// 2894원
+		}
+		if (myMoney >= 1000) {
+			count = myMoney / 1000;
+			System.out.println("1천원권 : " + count + "장");
+			myMoney %= 1000;// 894원
+		}
+		if (myMoney >= 500) {
+			count = myMoney / 500;
+			System.out.println("500원 : " + count + "개");
+			myMoney %= 500;// 394원
+		}
+		if (myMoney >= 100) {
+			count = myMoney / 100;
+			System.out.println("100원 : " + count + "개");
+			myMoney %= 500;// 94원
+		}
+		if (myMoney >= 50) {
+			count = myMoney / 50;
+			System.out.println("50원 : " + count + "개");
+			myMoney %= 50;// 44원
+		}
+		if (myMoney >= 10) {
+			count = myMoney / 10;
+			System.out.println("10원 : " + count + "개");
+			myMoney %= 10;// 4원
+		}
+	}
+}
+````
