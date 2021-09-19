@@ -304,3 +304,42 @@ public class CDMain4 {
 	}
 }
 ````
+# 연산(+, -, *, /) 출력
+
+* String + ? = String
+* String total = x + opeator(+) + y;
+
+````
+import java.util.Scanner;
+
+public class ex11 {
+	public static void main(String[] args) {
+		Scanner k = new Scanner(System.in);
+	
+		// 3개의 값을 입력받아(x, y, operator)
+		// operator에 따른 x, y의 연산 결과를 출력하세요(operator는 합, 차, 곱, 나)
+		
+		System.out.println();
+		int x = k.nextInt();
+		System.out.println();
+		String operator = k.next();  
+		System.out.println();
+		int y = k.nextInt();
+		int total = 0;
+	
+		if (operator.equals("합")) {
+			total = x + y;
+			System.out.println(x + " + " + y + " = " + x + y);
+		}else if (operator.equals("차")) {
+			total = x - y;
+			System.out.println(x + " - " + y + " = " + total);
+		}else if (operator.equals("곱")) {
+			total = x * y;
+			System.out.println(x + " * " + y + " = " + total);
+		}else if (operator.equals("나")) {
+			total = x / y;
+			System.out.println(x + " / " + y + " = " + total);	
+		}
+	} 			
+}
+````
