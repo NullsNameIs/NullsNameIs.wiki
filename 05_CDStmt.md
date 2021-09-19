@@ -420,3 +420,55 @@ public class NGame2 {
 	}
 }
 ````
+
+# Test 
+* 등급 산정, 평점 구하기
+````
+import java.util.Scanner;
+
+public class Test_Avg {
+	public static void main(String[] args) {
+
+		// 성적 평균점수 등급
+
+		// 입력 받기 중간 기말, 평점 구하기
+
+		// 90점 이상 A (훌륭합니다)
+		// 90점 이상 B (대단합니다)
+		// 90점 이상 C (조금 더 노력해)
+		// 90점 이상 D (공부좀해)
+		// 나머지 F (그래.)
+		// ctrl + shift + +,- 요
+
+		Scanner k = new Scanner(System.in);
+
+		System.out.println("중간점수 : ");
+		double mid = k.nextDouble();
+		System.out.println("기말점수:");
+		double last = k.nextDouble();
+
+		System.out.printf("중간점수 : %.1f 기말점수 : %.1f", mid, last);
+//평점 구하기
+		double avg = (mid + last) / 2;
+
+		System.out.println("평점:" + avg);
+		if (avg >= 90) {
+
+			System.out.println("등급:A");
+
+		} else if (avg >= 80) {
+
+			System.out.println("등급:B");
+		} else if (avg >= 70) {
+
+			System.out.println("등급:C");
+		} else if (avg >= 60) {
+
+			System.out.println("등급:D");
+		} else {
+
+			System.out.println("등급:F");
+		}
+	}
+}
+````
