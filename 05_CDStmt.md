@@ -343,3 +343,34 @@ public class ex11 {
 	} 			
 }
 ````
+# Random
+````
+import java.util.Random;
+import java.util.Scanner;
+
+public class NGame {
+	public static void main(String[] args) {
+
+		// Number Game (Up Down) 
+		Scanner k = new Scanner(System.in);
+		Random r = new Random();
+
+		// 랜덤 숫자 뽑기
+		int conNum = r.nextInt(3) + 1; // 3개중에 랜덤, 0부터 시작
+		System.out.println(conNum); // 컴퓨터가 뽑은 랜덤 숫자(개발자 확인용)
+
+		// 사용자가 대답
+		System.out.println("Num : ");
+		int myNum = k.nextInt();
+
+		// 판정
+		if (conNum == myNum) {
+			System.out.println("Correct");
+		} else if (conNum < myNum) {
+			System.out.println("Down");
+		} else if (conNum > myNum) {
+			System.out.println("Up");
+		}
+	}
+}
+````
