@@ -472,3 +472,44 @@ public class Test_Avg {
 	}
 }
 ````
+# Test1-2
+````
+import java.util.Scanner;
+
+public class Test_Avg2 {
+	public static void main(String[] args) {
+
+		Scanner k = new Scanner(System.in);
+
+		System.out.println("중간점수:");
+		double mid = k.nextDouble();
+		System.out.println("기말점수:");
+		double last = k.nextDouble();
+
+//평점 구하기
+		double avg = (mid + last) / 2;
+
+		System.out.println("평점:" + avg);
+		String grade = "F";
+
+		if (avg >= 90) {
+			grade = "A";
+			System.out.println("등급: " + grade);
+		} else if (avg >= 80) {
+			grade = "B";
+			System.out.println("등급: " + grade);
+		} else if (avg >= 70) {
+			grade = "C";
+			System.out.println("등급: " + grade);
+		} else if (avg >= 60) {
+			grade = "D";
+			System.out.println("등급: " + grade);
+		} else {
+			grade = "F";
+			System.out.println("등급: " + grade);
+		}
+		System.out.println("평점:" + avg);
+		System.out.println("등급:" + grade);
+	}
+}
+````
