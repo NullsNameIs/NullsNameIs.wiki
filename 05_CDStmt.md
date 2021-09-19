@@ -1,3 +1,4 @@
+21.09.06
 # 조건식 if
 
 Conditional Statement (조건문 if)
@@ -7,6 +8,7 @@ Conditional Statement (조건문 if)
 	// }
 ````
 
+# if-else
 ````
 import java.util.Scanner;
 
@@ -81,6 +83,87 @@ public class CDmain1 {
 		/*
 		 * t || t && t = t >t t || t && f = f >t t || f && t = t >t t || t && t = f >
 		 */
+	}
+}
+````
+
+
+````
+public class CDmain2 {
+	public static void main(String[] args) {
+		if (true) {
+		System.out.println("ok");
+		}
+		System.out.println("ok");
+		if (false) {
+			System.out.println("ok2");
+		}
+		int a = 9;
+		if (a % 2 == 0) {
+			System.out.println(a + "는 짝수다");
+			System.out.println(a + "는 2의 배수다");
+		}
+		if (a % 3 == 0) {
+			System.out.println(a + "는 3의 배수다");
+		}
+		if (a % 4 == 0) {
+			System.out.println(a + "는 4의 배수다");
+		}
+	}
+}
+````
+# if, else if, else
+````
+public class CDMain3 {
+	public static void main(String[] args) {
+
+// if, else if, else (여러 조건 중 하나만)
+
+		int age = 12;	
+//1. 나이가 20살이면 "어서오세요"
+//2. 15 <= 나이 < 20 이면 "더 크면 오세요"
+//3. 10 <= 나이 < 15 면 "나가"
+//4. 나머지는 "귀엽네"
+
+		if (age >= 20) {
+			System.out.println("어서오세요");
+		} else {
+			if (age >= 15) {
+				System.out.println("더크면오세요");
+			} else {
+				if (age >= 10) {
+					System.out.println("나가");
+				} else {
+					System.out.println("귀엽네");
+				}
+			}
+		}
+		System.out.println("---------------");
+
+		if (age >= 20) {
+			System.out.println("어서오세요");
+		} else if (age >= 15) {
+			System.out.println("더크면와라");
+		} else if (age >= 10) {
+			System.out.println("나가");
+		} else {
+			System.out.println("귀엽네");
+		}
+		System.out.println("------------------");
+		
+		//Test
+		int height = 120;
+		
+		if (height >= 150) {
+			System.out.println("welcome");
+		}else if (height >= 130) {
+			System.out.println("welcome friend");
+			
+		}else if (height >= 100) {
+			System.out.println("welcome boy");
+		}else {
+			System.out.println("get out");
+		}	
 	}
 }
 ````
