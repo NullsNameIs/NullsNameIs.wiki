@@ -638,3 +638,160 @@ public class Test_ChangeMoney2 {
 	}
 }
 ````
+# Test_login
+````
+import java.util.Scanner;
+
+public class Test_login {
+	public static void main(String[] args) {
+
+		Scanner k = new Scanner(System.in);
+
+		// id.pw
+
+		System.out.println("ID 입력:");
+		String id = k.next();
+		System.out.println("PW 입력:");
+		String pw = k.next();
+
+		// id-hs
+		// pw-1004
+		// id가 틀리면 "id"에러 출력
+		// pw가 틀리면 "pw"에러 출력
+
+		// 둘 다 맞으면 "로그인 성공"출력
+
+		if (id.equals("hs")) {
+			if (pw.equals("1004")) {
+				System.out.println("로그인 성공");
+			} else {
+				System.out.println("pw 에러");
+			}
+		} else {
+			System.out.println("id 에러");
+		}
+	}
+}
+````
+# Test_홀짝
+````
+import java.util.Random;
+import java.util.Scanner;
+
+public class Test_OE {
+	public static void main(String[] args) {
+
+		// Odd Even - 홀짝 게임
+
+		// 컴터 랜덤 숫자
+
+		// 내가 입력 답
+		// Test_Q 참고해서
+		// 홀, 짝 or 1, 2 알아서
+
+		// 판정
+		// 만약 내가 홀인데 컴퓨터도 홀이면 정답.
+		// 만약 내가 짝인데 컴퓨터도 짝이면 정답.
+		// 만약 내가 짝인데 컴퓨터도 홀이면 오답.
+		// 만약 내가 홀인데 컴퓨터도 짝이면 오답.
+		Random r = new Random();
+		Scanner k = new Scanner(System.in);
+
+		int conNum = r.nextInt(2) + 1; // 1.2중
+//		System.out.println(conNum); 
+		int turn = 0; // 1.2중
+		while (true) {
+			conNum = r.nextInt(2) + 1;
+			System.out.println(conNum);// 개발자확인용
+
+			System.out.println("1.홀 2.짝");
+			int num = k.nextInt();
+
+			if (conNum % 2 == 1 && num % 2 == 1) {
+				System.out.printf("Correct you tried %d times", turn);
+				break;
+			} else if (conNum % 2 == 0 && num % 2 == 0) {
+				System.out.printf("Correct you tried %d times", turn);
+				break;
+			} else if (conNum % 2 == 1 && num % 2 == 0) {
+				System.out.println("오답");
+			} else if (conNum % 2 == 0 && num % 2 == 1) {
+				System.out.println("오답");
+			}
+		}
+	}
+}
+````
+# Test_Q
+````
+import java.util.Scanner;
+
+public class Test_Q {
+	public static void main(String[] args) {
+
+		// 문제
+
+		Scanner k = new Scanner(System.in);
+
+		System.out.println("어려워요 ?? ");
+
+		System.out.println("가. 그렇다    나. 아니다");
+		String ans = k.next();
+
+		if (ans.equals("가")) {
+			System.out.println("힘내세요");
+		} else if (ans.equals("나")) {
+			System.out.println("좋네요");
+		} else {
+			System.out.println("입력 오류");
+		}
+
+		System.out.println("--------------------------------");
+
+		System.out.println("````````어려워요 ??");
+
+		System.out.println("1. 그렇다\t\t2. 아니다");
+		int ans2 = k.nextInt();
+
+		if (ans2 == 1) {
+			System.out.println("힘내세요");
+		} else if (ans2 == 2) {
+			System.out.println("좋네요");
+		} else {
+			System.out.println("입력 오류");
+		}
+		System.out.println("--------------------------------");
+	}
+}
+````
+# Test_SwitchCase
+````
+public class Test_SwitchCase {
+	public static void main(String[] args) {
+
+		// Test
+
+		// 각월이 몇일까지잇는지알려주는프로그램
+		// ex)1입력하면> "31일까지" 출력
+
+		// 31)1,3,5,7,8,10,12
+		// 30)4,6,9,11
+		// 28)2
+
+		int day = 5;
+		switch (day) {
+		case 1, 3, 5, 7, 8, 10, 12:
+			System.out.println(31 + "일까지");
+			break;
+		case 4, 6, 9, 11:
+			System.out.println(30 + "일까지");
+			break;
+		case 2:
+			System.out.println(28 + "일까지");
+			break;
+		default:
+			break;
+		}
+	}
+}
+````
