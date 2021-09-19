@@ -237,3 +237,70 @@ public class CDMain4 {
 	}
 }
 ````
+# Switch case
+
+* 중첩 if문 : 두 조건이 모두 참 일때 모두 실행
+* 첫번째 if문이 참일때 실행
+
+````
+public class CDMain4 {
+	public static void main(String[] args) {
+		int a = 5;
+
+// if, else if (여러개 조건 중 하나만)
+		// 1. 5배수 조건 "a는 5의 배수" 출력
+		// 2. 2배수 조건 "a는 2의 배수" 출력
+		// 3. 4배수 조건 "a는 4의 배수" 출력
+		// 나머지는 해당 없음
+		/*
+		 * if (a % 5 == 0) { System.out.println("a는 5의 배수"); } else if (a % 2 == 0) {
+		 * System.out.println("a는 2의 배수"); } else if (a % 4 == 0) {
+		 * System.out.println("a는 4의 배수"); } else { System.out.println("해당 없음"); }
+		 */
+		// 1. 사용자가 a라는 값을 입력했을 때, a의 값이 몇의 배수인지
+
+		if (a % 5 == 0) {
+			System.out.println(a + "는 5의 배수");
+		} else if (a % 2 == 0) {
+			System.out.println(a + "는 2의 배수");
+		} else if (a % 4 == 0) {
+			System.out.println(a + "는 4의 배수");
+		} else {
+			System.out.println("해당 없음");
+		}
+		System.out.println("------------");
+
+		// 다중 if문
+		if (a % 2 == 0) {
+			System.out.println("a는 2의 배수");
+		}
+		if (a % 4 == 0) {
+			System.out.println("a는 4의 배수");
+		}
+	
+		int b = 10;
+
+		if (b % 2 == 0) {
+			System.out.println(b + "는 2배수");
+
+			if (b % 5 == 0) {
+				System.out.println(b + "는 5배수");
+			}
+		}
+		int c = 12;
+
+		if (c % 3 == 0) {
+			System.out.println(c + "는 3배수");
+
+			if (c % 4 == 0) {
+				System.out.println(c + "는 4배수");
+			} else {
+				System.out.println("3배수라 첫문장은 실행됐지만 4배수는 아님");
+			}
+
+		} else {
+			System.out.println("c에 4가 있지만 중첩이라 안에꺼 실행 안됨");
+		}
+	}
+}
+````
