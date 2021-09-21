@@ -151,7 +151,7 @@ public class AMain2 {
 	}
 }
 ````
-# 합계출력
+# 합계 출력
 ````
 import java.util.Scanner;
 
@@ -212,6 +212,127 @@ public class AMain3 {
                  * su[i][j] = numm++; 
                  * System.out.print(su[i][j] + " ");
 		 */	
+	}
+}
+````
+# 반복문 출력
+````
+public class AMain4 {
+	public static void main(String[] args) {
+
+		int aa[] = { 100, 200, 300, 400 };
+		int bb[] = new int[] { 100, 200, 300 };
+
+		// 알고잇을때
+		int cc[];
+		cc = new int[] { 100, 200 };
+
+		// 한칸짜리 0만 가능
+		int dd[] = new int[1];
+		dd[0] = 100;
+
+		// 결과 출력되게 (반복문)
+		// aa[0] = 100 aa[1] = 200 aa[2] = 300 aa[3] = 400
+		// bb[0] = 100 bb[1] = 200 bb[2] = 300
+		// aa[0] = 100 cc[1] = 200
+		// dd[0] = 100
+
+		for (int i = 0; i < aa.length; i++) {
+			System.out.printf("aa[%d] = %d\t", i, aa[i]);
+		}
+		System.out.println();
+		for (int i = 0; i < bb.length; i++) {
+			System.out.printf("bb[%d] = %d\t", i, bb[i]);
+		}
+		System.out.println();
+		for (int i = 0; i < cc.length; i++) {
+			System.out.printf("cc[%d] = %d\t", i, cc[i]);
+		}
+		System.out.println();
+		for (int i = 0; i < dd.length; i++) {
+			System.out.printf("dd[%d] = %d\t", i, dd[i]);
+		}
+		System.out.println();
+	}
+}
+``
+# 2차원 배열, 3차원 배열
+````
+public class AMain5 {
+	public static void main(String[] args) {
+
+		// 2차원 배열
+
+		// 학생들의 키, 체중 (한명만 만들게 아님) / 0부터 행,열
+
+		int[][] stud = { { 180, 80 }, { 170, 70 }, { 160, 60 }, };
+		/*
+		 * 180 80 170 70 160 60
+		 */
+
+		// 첫번째 학생의 키
+		System.out.println(stud[0][0]);
+
+		// 세번째 학생의 체중
+		System.out.println(stud[2][1]);
+
+		// 두번째 학생의 키
+		System.out.println(stud[1][0]);
+
+		System.out.println("----------------");
+
+		// 이름, 사는곳
+		String[][] ss = { { "건우", "서대문" }, { "재식", "종로" }, { "김초롱", "동대문" } };
+		// 두번쨰 사람의 사는곳
+		System.out.println(ss[1][1]);
+		// 첫번째 사람의 이름
+		System.out.println(ss[0][0]);
+		// 세번째 사람의 이름과 사는곳
+		System.out.println(ss[2][0] + " " + ss[2][1]);
+
+		System.out.println("----------------");
+
+		// 3행 4열짜리
+		int[][] ar = new int[3][4];
+		// String[][] arr = new String[3][4];
+		// int[] array = new int[3];
+
+		// 값을 세팅
+		// 이중 for문
+		System.out.println("-----JUYOUNG-----");
+		int num = 1;
+		for (int i = 0; i < 3; i++) { // 행
+			for (int j = 0; j < 4; j++) { // 열
+				// 값 대입
+				ar[i][j] = num++; // ++num , num++
+				System.out.print(ar[i][j] + " ");
+				/*
+				 * System.out.printf("%d\t", num); num++;
+				 */
+			}
+			System.out.println();
+		}
+
+		// System.out.printf("%d\t", num);
+		// 1증가 시키기
+
+		// 그거 다 출력하기
+
+		for (int i = 0; i < 3; i++) { // 행
+			for (int j = 0; j < 4; j++) { // 열
+				// 값 대입
+				ar[i][j] = num++;
+				System.out.println(ar[i][j] + "\t");
+			}
+		}
+		System.out.println();
+
+//[면][행][열] 
+		int[][][] aa = { { { 1, 2, 3 }, { 4, 5, 6 }, { 7, 8, 9 } }, { { 10, 11, 12 }, { 13, 14, 15 }, { 16, 17, 18 } }
+
+		};
+		System.out.println(aa[0][2][1]);
+		System.out.println(aa[1][0][2]);
 	}
 }
 ````
