@@ -1,7 +1,6 @@
 2021.09.17
 
-#오버로딩
-
+# 오버로딩
 ````
 public class Cal {
 	public static void add(int a, int b) {
