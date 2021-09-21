@@ -121,3 +121,45 @@ public class RSMain1 {
 	}
 }
 ````
+
+# break
+* break: 현재 위치에서 가장 가까운 switch문 또는 반복문 탈출
+* 무한루프 빠져나오려면 break
+
+````
+public class RSMain2 {
+	public static void main(String[] args) {
+		// for (int i = 0; true; i++) {
+		// System.out.println(i);
+		// }
+//		for (;;) {
+//			System.out.println("test");
+//		}
+		for (int i = 0; i < 3;) {
+			i++;
+			System.out.println(i);
+		}
+//		while (true) {
+//		System.out.println("dd");
+//}
+		int a = 0;
+		for (;;) {
+			System.out.println("for문 무한루프 : " + a);
+			a++;
+
+			if (a > 10) {
+				break; // for문 탈출
+			}
+		}
+		int b = 0;
+		while (true) {
+			System.out.println("while문 무한루프 : " + b);
+			b++;
+
+			if (b > 5) {
+				break; // while문 탈출
+			}
+		}
+	}
+}
+````
