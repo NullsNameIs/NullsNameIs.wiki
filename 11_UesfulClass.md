@@ -73,3 +73,102 @@ Test
 	}
 }
 ````
+* 클래스의 유용한 기능들
+(s.equals( )); 문자의 비교시 equals 사용
+* 문자열 분리, split : 나눠주는거, token : 잘라주는칼
+````
+import java.util.StringTokenizer;
+
+public class UCMain {
+	public static void main(String[] args) {
+		String s = "안녕";
+		String ss = new String("와우 곧 점심"); // 3번째 글자 빈칸
+
+//		System.out.println(s = ss);
+//		System.out.println(s.equals(sss)); //문자의 비교
+
+		// ss의 두번째 글자 출력
+		System.out.println(ss.charAt(1));
+		// ss의 세번째 글자 출력
+		System.out.println(ss.charAt(2));
+		// ss의 전체 글자 수 출력
+		System.out.println(ss.length());
+		System.out.println("----------");
+
+		// ss에서 '곧'이라는 글자가 몇 번째에 있나? =>3번째 // 컴퓨터 인덱스 카운트> 0123 곧 3번째
+		System.out.println(ss.indexOf("곧"));
+		// ss가 '와'로 시작하는가? =>t
+		System.out.println(ss.startsWith("와"));
+		// ss가 '음'으로 끝나는가? =>f
+		System.out.println(ss.endsWith("음"));
+		// ss가 '심'으로 끝나는가? =>t
+		System.out.println(ss.endsWith("심"));
+
+		System.out.println("----------");
+
+		// 구글링
+		// ss에 '곧'을 '이제'로 바꾸기 -> 자바 문자 바꾸기c
+		System.out.println(ss.replace("곧", "이제"));
+		ss = ss.replace("곧", "이제");
+
+//		String a = "곧";
+//		a = a.replace("곧", "이제");
+//		System.out.println(a);
+
+		// ss에 2~4번째 글자 까지 출력 -우 이/ 우 곧 / 두번째 세번째 네번째글자 /우 이제/
+//		String ss1 = "와우 곧 점심";
+//		String piece1 = ss1.substring(1,4);		
+//		System.out.println(piece1);
+
+//		or  System.out.println(ss.substring(1, 4));
+
+		System.out.println(ss.replace("곧", "이제").substring(1, 4));
+
+		System.out.println("-------------");
+
+		String sss = "사과,딸기,바나나";
+
+// 회원가입> 상세주소
+		String[] sss2 = sss.split(",");
+
+		for (String sss3 : sss2) {
+			System.out.println(sss3);
+		}
+		System.out.println("----");
+
+		StringTokenizer st = new StringTokenizer(sss, ",");
+		System.out.println(st.nextToken());
+		System.out.println(st.nextToken());
+		System.out.println(st.nextToken());
+
+		StringTokenizer st2 = new StringTokenizer(sss, ",");
+		// 횟수 모르니까 -> 잘라진 조각이 잇으면true
+		while (st2.hasMoreTokens()) {
+			System.out.println(st2.nextToken());
+		}
+		System.out.println("---------");
+		
+		//문자열 붙이기 문자 +로 붙일수잇음.
+		
+		//안좋은 방법.
+		String s1 = "곧";
+		s1 += "끝";
+		s1 += "나";
+		s1 += "네";
+		s1 += "요";
+		
+		System.out.println(s1);
+		
+		//좋은 방법.
+		StringBuffer sb = new StringBuffer();
+		
+		String s2 = "곧";
+		sb.append(s2);
+		sb.append("끝");
+		sb.append("나");
+		sb.append("네");
+		sb.append("요");
+		System.out.println(sb);	
+	}
+}
+````
