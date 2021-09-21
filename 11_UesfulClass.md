@@ -73,9 +73,11 @@ Test
 	}
 }
 ````
-* 클래스의 유용한 기능들
-(s.equals( )); 문자의 비교시 equals 사용
+# 클래스의 유용한 기능
+
+* (s.equals( )); 문자의 비교시 equals 사용
 * 문자열 분리, split : 나눠주는거, token : 잘라주는칼
+
 ````
 import java.util.StringTokenizer;
 
