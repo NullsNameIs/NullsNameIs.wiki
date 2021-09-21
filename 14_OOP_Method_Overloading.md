@@ -39,7 +39,9 @@ public class Cal {
 ````
 # 합 출력
 * 정수 넣으면 합 출력
-* 정수를 몇개 넣든 다 더해주는 메소드 - Cal.add_free( , , ,... );
+* 정수를 몇개 넣든 다 더해주는 메소드 
+> Cal.add_free( , , ,... );
+
 ````
 public class MOMain {
 	public static void main(String[] args) {
