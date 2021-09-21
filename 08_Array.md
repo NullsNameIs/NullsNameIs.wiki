@@ -255,8 +255,12 @@ public class AMain4 {
 		System.out.println();
 	}
 }
-``
-# 2차원 배열, 3차원 배열
+````
+# 2차원 배열
+( , ) = 행, 열
+
+3차원 배열 = 면, 행, 열 
+
 ````
 public class AMain5 {
 	public static void main(String[] args) {
