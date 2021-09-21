@@ -419,4 +419,116 @@ public class RSMain4_Test {
 		// 2. 업다운게임 - 고정
 	}
 }
-``````
+````
+# continue
+````
+import java.util.Scanner;
+
+public class RSMain5 {
+	public static void main(String[] args) {
+
+		// break /현재 위치에서 가장 가까운 switch문 또는 반복문 탈출
+		// continue/ 현재 수행 건너뛰고 증감식으로넘어감(다음반복을진행)
+
+		for (int i = 1; i < 11; i++) {
+
+			if (i % 2 == 1) {
+				continue;
+			}
+			System.out.println(i);
+		}
+		// 레이블(기능은 좋음, 사람들이 안씀)
+		Scanner k = new Scanner(System.in);
+		int ans = 0;
+		// for 문 3번 - 4, 3번써야 탈출
+		aaa: for (int i = 0; i < 3; i++) {
+
+			bbb: while (true) {
+
+				System.out.println("정답은 ?");
+				ans = k.nextInt(); // 입력받기
+				switch (ans) {
+				case 1:
+					System.out.println("1번");
+					break;
+				case 2:
+					System.out.println("2번");
+					break;
+				case 3:
+					System.out.println("3번");
+					break;
+				case 4:
+					System.out.println("4번. 종료");
+					// break bbb; while 문 탈출인데 for문 때문에 3번 종료해야됨
+					break aaa; // for문 종료
+				default:
+					System.out.println("입력 오류");
+					break;
+				}
+				// if(ans == 4) break;
+
+			} // switch case가 끝나는곳
+		}
+	}
+}
+````
+# Test2
+````
+import java.util.Scanner;
+
+public class RSMain5_Test {
+	public static void main(String[] args) {
+
+		// IF
+		/*
+		 * 1.상품등록 2. 상품검색 3. 상품삭제 4. 종료
+		 * 
+		 * 몇번? : (사용자가 여기 입력)
+		 * 
+		 * 1번 입력하면 '등록합니다' 출력, 2번이면 '검색합니다'
+		 * 
+		 * 3번 입력하면 '삭제합니다' 출력, 4번 프로그램종료
+		 * 
+		 * 그 외 번호 입력시 '입력 오류' 출력
+		 */
+		while (true) {
+			Scanner k = new Scanner(System.in);
+			System.out.println("1.상품등록 2. 상품검색 3. 상품삭제 4. 종료");
+			System.out.println("몇 번? : ");
+			int num = k.nextInt();
+			
+			switch (num) {
+			case 1:
+				System.out.println("1.상품등록");
+				break;
+			case 2:
+				System.out.println("2.상품검색");
+				break;
+			case 3:
+				System.out.println("3.상품삭제");
+				break;
+			case 4:
+				System.out.println("4.종료");
+				break;
+			default:
+				break;
+			}		
+                        System.out.println("------------");
+						
+/*
+			if (num == 1) {
+				System.out.println("등록합니다");
+			} else if (num == 2) {
+				System.out.println("검색합니다");
+				System.out.println("품명 : ");
+				k.next();
+			} else if (num == 3) {
+				System.out.println("삭제합니다");
+			} else if (num == 4) {
+				System.out.println("프로그램종료");
+				break;
+			} else {
+				System.out.println("입력 오류");
+			}
+*/
+````
