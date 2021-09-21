@@ -270,7 +270,7 @@ public class RSMain3 {
 	}
 }
 ````
-* while
+# while
 ````
 import java.util.Scanner;
 
@@ -377,3 +377,46 @@ public class RSMain4 {
 	}
 }
 ````
+# Test
+````
+import java.util.Random;
+import java.util.Scanner;
+
+import com.sun.source.tree.WhileLoopTree;
+
+public class RSMain4_Test {
+	public static void main(String[] args) {
+
+		// 컴퓨터 0~3사이의 랜덤 값 // 4는 갯수표시
+		Random r = new Random();
+		Scanner k = new Scanner(System.in);
+		int com = r.nextInt(4); // 0에서 3까지.
+
+		int myNum = 5; // 컴퓨터 숫자 피해서 선언
+
+		// 내가 입력한게 컴 숫자랑 일치할때까지 반복 (맞추면 끝)/같을때브레이크
+
+		while (com != myNum) {
+			com = r.nextInt(); // 랜덤 다음의 정수 다시셋팅
+			System.out.println(com); // 개발자 확인용
+			System.out.println("숫자를 입력하세요");
+			myNum = k.nextInt();
+		}
+		/*
+		while (true) {
+			System.out.println(com); //개발자 확인용
+			System.out.println("숫자를 입력하세요");
+			myNum = k.nextInt();	
+			if (com == myNum) {
+				break;
+			}
+		}
+		*/
+                System.out.println("정답!");
+
+		// 1 .홀짝 - 텀마다 다시
+
+		// 2. 업다운게임 - 고정
+	}
+}
+``````
