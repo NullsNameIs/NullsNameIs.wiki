@@ -7,7 +7,6 @@
   	public static void 함수명 (자료형 변수명, 자료형 변수명, ... (parameter)){
         내용
   	}
-	
 ````
 
 1.  함수의 인자(argument), 매개변수(parameter) : 함수 수행에 필요한 것들 
