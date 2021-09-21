@@ -565,7 +565,7 @@ public class RS_Practice {
 ````
 # 달력 
 * 세로출력
-이중 for문 switch case로 값 조절 OR if문 사용
+* 이중 for문 switch case로 값 조절 or if문 사용
 ````
 import java.util.Iterator;
 
