@@ -163,3 +163,217 @@ public class RSMain2 {
 	}
 }
 ````
+# 중첩for
+````
+public class RSMain3 {
+	public static void main(String[] args) 
+		for (int dan = 2; dan < 10; dan++) {
+			System.out.printf("%d단\n", dan);
+
+			for (int j = 1; j < 10; j++) {
+				System.out.printf("%d x %d = %d\n", dan, j, dan * j);
+			}
+			System.out.println();
+		}
+
+		// for(int connectedPort = 0; connectedPort < 12; connectedPort++)
+
+		System.out.println("-----------");
+		System.out.println("구글링 x");
+
+		// z
+		// zz
+		// zzz
+		// zzzz
+		// zzzzz
+
+		for (int i = 1; i <= 5; i++) {
+
+			for (int j = 0; j < i; j++) {
+				System.out.print("z");
+			}
+			System.out.println();
+                        
+//정리
+			// 첫번째 실행 : i , j -> z 몇번 출력 ? i, j = 0 , z출력 > 안됨.
+			// 두번째 실행 : i , j -> z 몇번 출력 ? i = 1 , j = 0 , 0 < 1 z
+			// 세번째 실행 : i , j -> z 몇번 출력 ? i = 1 , j = 1 ,
+			// 네번째 실행 : i , j -> z 몇번 출력 ? i = 2 , j = 0 , 0 < 2 z
+			// 다섯번 실행 : i , j -> z 몇번 출력 ? i = 2 , j = 1 , 1 < 2 zz
+		}
+
+		// zzzz
+		// zzz
+		// zz
+		// z
+		// 4부터 1까지 i를 빼기
+
+		for (int i = 4; i >= 1; i--) {
+			for (int j = 0; j < i; j++) {
+				System.out.println("z");
+			}
+			System.out.println();
+		}
+
+		for (int i = 1; i < 5; i++) {
+			for (int j = 4; j >= i; j--) {
+				System.out.println("z");
+			}
+			System.out.println();
+		}
+		System.out.println("----------");
+
+		/*
+		 * int a[5] = {5, 4, 3, 2, 1}; a[0] = 5, a[1] = 4, ... , a[4] = 1
+		 */
+
+		System.out.println("허돌");
+		for (int i = 1; i <= 5; i++) {
+			for (int j = 0; j < i; j++) {
+				System.out.print(" ");
+			}
+			System.out.println("z");
+			System.out.println("");
+		}
+		System.out.println("--------------");
+
+		for (int i = 1; i <= 5; i++) {
+			for (int j = 1; j <= i; j++) {
+				if (j % 2 == 1) {
+					System.out.print("z");
+				}
+				if (j % 2 == 0) {
+					System.out.print(" ");
+				}
+			}
+			System.out.println();
+		}
+
+		for (int i = 1; i <= 5; i++) {
+			for (int j = 1; j <= i; j++) {
+				if (j % 2 == 1) {
+					System.out.print("z ");
+				}
+			}
+			System.out.println();
+		}
+
+		for (int i = 0; i < 5; i++) {
+			for (int j = 0; j < i + 1; j++) {
+				if (j % 2 == 1) {
+				} else {
+					System.out.print("z ");
+				}
+			}
+			System.out.println();
+		}
+	}
+}
+````
+* while
+````
+import java.util.Scanner;
+
+public class RSMain4 {
+	public static void main(String[] args) {
+
+		// 1+2+3+4+5...+10 = 55
+		// 횟수를 알고 있음
+		// a 입력받음, 1000-(1+2+...+a)=?
+
+		Scanner k = new Scanner(System.in);
+		int a = k.nextInt();
+
+		int total = 0;
+		for (int i = 0; i < a + 1; i++) {
+			total += i;
+		}
+		System.out.printf("%d\n", 1000 - total);
+		// System.out.println(1000 - total);
+
+		int i;
+
+		for (i = 1; i < 11; i++) {
+			// total += i;
+		}
+		System.out.println(total);
+
+		System.out.println("-------------");
+
+		// for (반복횟수)
+		// while (반복 조건)
+		// 1234..몇까지 더해야 1000넘나요?
+		// 몇ㄲㅏ지더해야 10이상?
+
+		int b = 0;
+		int step = 0;
+		while (b < 10) {
+			b += step;
+			if (b >= 10)
+				break;
+			step++;
+		}
+//정리
+		// 1번 실행. b = 0, step = 0 , step -> 1로 바뀜
+		// 2번 실행. b = 1, step = 1 , step -> 2로 바뀜
+		// 3번 . b = 3, step = 2 , step -> 3로 바뀜
+		// 4번 . b = 6, step = 3 , step -> 4
+		// 5번 . b = 10, step = 4, step -> 5로 바뀜
+		// 6번 . b = 10이여서 while 문이 수행되지 않음. 이때, step = ? 5
+
+		System.out.println(b);
+		System.out.println(step); // 하나가 더해진 상태로 빠져나왓기 때문에 그걸빼줌
+		// 몇까지 더해야 50이넘나요? 10
+
+		System.out.println("--------");
+
+		// 입력
+		// 0넣으면 stop == 0이 아니면 계속 동작
+
+		int c = 1;
+
+		while (c != 0) {
+			System.out.println("f : ");
+			c = k.nextInt();
+		}
+		while (true) {
+			System.out.println("c : ");
+			c = k.nextInt();
+			if (c == 0) {
+				break;
+			}
+		}
+		int aaa = 0;
+		while (true) {
+			System.out.println(aaa);
+			if (aaa == 10) {
+				break;
+			}
+			aaa++;
+		}
+		// 몇까지 더해야 500이넘나?
+		int d = 0;
+		int ii = 1;
+		while (true) {
+			d += ii;
+			ii++;
+			if (d >= 500) {
+				break;
+			}
+		}
+		System.out.println(ii - 1);
+
+		// do - while
+		// 조건 여부와 상관없이 한번은 실행 보장
+		int kk = 0;
+		int ll = 0;
+		do {
+			kk += 2;
+			ll++;
+		} while (kk < -100);
+
+		System.out.println(kk);
+		System.out.println(ll);
+	}
+}
+````
