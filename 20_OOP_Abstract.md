@@ -2,8 +2,7 @@
 
 # Main
 
-* 정의
-* 이름넣어서 값생성하기위해, overload -> 기본생성자
+* 이름 넣어서 값 생성하기 위해, overload, 기본생성자 
 ````
 public class OAMain {
 	public static void main(String[] args) {
@@ -17,9 +16,16 @@ public class OAMain {
 		Hulk hulk = new Hulk("헐크");
 		hulk.attack();
 	}
-}
+} 
 ````
 # Abstract
+
+* 추상 클래스 : 실체 클래스들의 공통적 특성을 추출해서 선언한 클래스(실체 클래스와 상속의 관계)
+필드, 생성자, 메소드 선언 가능
+
+1. 실체 클래스들의 공통된 필드와 메소드의 이름을 통일시켜줌 
+2. 실체 클래스를 작성할 때 시간 절약 (실체 클래스마다 다른점만 실체 클래스에 선언하기때문)
+
 * 상속 extends
 * 재정의 override
 ````
