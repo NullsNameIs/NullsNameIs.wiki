@@ -44,7 +44,7 @@ public class Human {
 ````
 
 
-# Private
+# Private, Overload
 
 * 기본생성자, 오버로딩 생성자 생성
 * Private -> 필드에 직접 접근 못하게 함
@@ -146,7 +146,7 @@ public class Product {
 }
 ````
 
-# Notebook
+# Notebook, Override
 * 추가정보 -> 오버라이딩(재정의로)
 ````
 public class Notebook extends Product {
