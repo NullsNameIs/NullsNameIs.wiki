@@ -162,4 +162,43 @@ public class Notebook extends Product {
 }
 ````
 
+# Random
+* 랜덤 숫자 (짝수만) --> (a % 2 == 0)
+* 짝수만 랜덤으로 뽑아주는 박스
+````
+import java.util.Random;
+
+public class IAMain3 {
+	public static void main(String[] args) {
+
+		// 랜덤 숫자 (짝수만)
+		Random r = new Random();
+		int a = r.nextInt(5);
+		if (a % 2 == 0) {
+			System.out.println(a);
+		}
+		System.out.println("--------");
+		Box b = new Box();
+		System.out.println(b.nextInt(3));
+	}
+}
+````
+# Box
+* 오버라이드 재정의 for 원하는대로 사용
+* 다시한번 부름 : return nextInt();
+````
+import java.util.Random;
+
+public class Box extends Random {
+
+	@Override
+	public int nextInt(int value) {
+		int temp = super.nextInt(value);
+		if (temp % 2 == 0) {
+			return temp;
+		}
+		return nextInt(value);
+	}
+}
+````
 
