@@ -13,12 +13,15 @@ public class BMIMain {
 }
 ````
 
-# act
+# Doctor
+
 if 와 try catch 사용 정보 산출
+
 * g.act2(); -> 손님이 두번째 행동을 하도록함
 * act3(g); -> bmi 수치 구하기
 * act4(g); -> 판정 및 안내
 
+Thread.sleep(300); : 출력 늦춰주는 역할
 ````
 public class Doctor {
 	public void act1(Guest g) {
@@ -61,8 +64,7 @@ public class Doctor {
 	}
 }
 ````
-
-
+# Guest
 ````
 import java.util.Scanner;
 
