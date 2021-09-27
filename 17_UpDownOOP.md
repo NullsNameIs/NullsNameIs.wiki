@@ -77,6 +77,8 @@ public class Player {
 ````
 
 # UpdownMain
+
+* 심판이 게임 진행 -> play();
 ````
 public class UpDownMain {
 	public static void main(String[] args) {
@@ -88,7 +90,6 @@ public class UpDownMain {
 		Enemy e = new Enemy();
 		Judge j = new Judge();
 
-		// 심판이 게임 진행
 		j.play(e, p);
 	}
 }
